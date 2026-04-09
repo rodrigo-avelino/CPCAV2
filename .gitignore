@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+bin/
+build/
+develop-eggs/
+dist/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# VIRTUAL ENVIRONMENTS (Obrigatório)
+# Ignora a pasta padrão do venv
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables (Segurança)
+.env
+.flaskenv
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# unit test / coverage reports
+htmlcov/
+.tox/
+.nosexy/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# IDEs (Opcional, mas recomendado)
+.vscode/
+.idea/
+*.swp
+*.swo

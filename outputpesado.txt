@@ -1,0 +1,45 @@
+============================================================
+🎓 TRABALHO DE COMPUTAÇÃO PARALELA E CONCORRENTE
+============================================================
+============================================================
+🔬 ETAPA 1: PROFILING DO CÓDIGO SEQUENCIAL (300x300)
+============================================================
+Fração Paralelizável (P) Mapeada: 97.91% 
+
+🚀 INICIANDO MODO BENCHMARK PESADO (COLETA DE DADOS PARA O SLIDE)
+============================================================
+
+Testando matrizes 200x200...
+  [Sequencial]           0.6454 seg
+  [Paralelo - Elemento]  50.0649 seg
+  [Paralelo - Linha]     0.3834 seg
+  [Paralelo - Bloco]     0.1845 seg
+
+Testando matrizes 400x400...
+  [Sequencial]           6.3075 seg
+  [Paralelo - Elemento]  725.4937 seg
+  [Paralelo - Linha]     2.7066 seg
+  [Paralelo - Bloco]     1.4442 seg
+
+Testando matrizes 600x600...
+  [Sequencial]           24.9085 seg
+  [Paralelo - Elemento]  Ignorado (Travaria o SO)
+  [Paralelo - Linha]     9.3882 seg
+  [Paralelo - Bloco]     5.3298 seg
+
+Testando matrizes 800x800...
+  [Sequencial]           64.5892 seg
+  [Paralelo - Elemento]  Ignorado (Travaria o SO)
+  [Paralelo - Linha]     22.9999 seg
+  [Paralelo - Bloco]     13.0814 seg
+
+Testando matrizes 1000x1000...
+  [Sequencial]           130.2125 seg
+  [Paralelo - Elemento]  Ignorado (Travaria o SO)
+  [Paralelo - Linha]     45.6708 seg
+  [Paralelo - Bloco]     26.5816 seg
+
+============================================================
+📊 MÉTRICAS FINAIS (Matriz 1000x1000)
+Speedup: 4.90x | Eficiência: 61.23% | Amdahl (Máx): 6.98x
+============================================================
